@@ -1,0 +1,5 @@
+<div class="expense-card">
+    <h2>{{ expense().category }}</h2>
+    <p>Amount: {{ expense().amount | currency }}</p>
+    <p>Date: {{ expense().date | date }}</p>
+</div>

@@ -1,0 +1,17 @@
+<div class="listr-container">
+
+  <app-page-title [title]="'Expenses List'"></app-page-title>
+
+  @if (!expenses().length) { 
+  <div class="empty-state">
+    <p>Loading expenses...</p>
+  </div>
+}
+
+  <div class="expenses-list">
+    @for (expense of expenses(); track expense.id) {
+      <app-expense-card [expense]="expense"></app-expense-card>
+    }
+  </div>
+
+</div>

@@ -1,59 +1,100 @@
-# MoniFront
+# 💻 Expenses Frontend (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+Frontend para la gestión de gastos (expenses), construido con **Angular** y conectado a una API REST en .NET.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🚀 Características
 
-```bash
-ng serve
+- Listar gastos
+- Crear nuevos gastos
+- Consumo de API REST
+- Uso de Angular Signals y Forms
+
+---
+
+## 🧱 Arquitectura
+
+Estructura basada en componentes y separación por responsabilidades:
+
+```
+src/
+├── app/
+│   ├── core/
+│   │   └── layout/
+│   ├── domain/
+│   │   └── expenses/
+│   │       ├── components...
+│   │       ├── models/
+│   │       └── services/
+│   ├── shared/
+│   │   ├── components/
+│   │   ├── directives/
+│   │   └── pipes/
+│   └── app.ts
+└── environments/
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## ⚙️ Tecnologías
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Angular
+- TypeScript
+- RxJS
+- HTML + CSS
 
-```bash
-ng generate component component-name
+---
+
+## 🛠️ Configuración
+
+### 1. Clonar repositorio
+
+```
+git clone <repo-url>
+cd expenses-app
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
+### 2. Instalar dependencias
+
+```
+npm install
 ```
 
-## Building
+---
 
-To build the project run:
+### 3. Configurar URL del backend
 
-```bash
-ng build
+Modificar `environment.ts`:
+
+```ts
+apiUrl: '<Backend URL>'
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+### 4. Ejecutar la aplicación
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+```
+ng serve --ssl true
 ```
 
-## Running end-to-end tests
+La app estará disponible en:
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
+```
+http://localhost:4200
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 🔐 CORS
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Asegúrate de que el backend permita solicitudes desde:
+
+```
+http://localhost:4200
+```
+
+---

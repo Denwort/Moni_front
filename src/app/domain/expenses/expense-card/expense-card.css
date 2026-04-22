@@ -1,0 +1,34 @@
+.expense-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 12px 0;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  border-left: 5px solid #4f46e5; /* toque moderno */
+}
+
+.expense-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.expense-card h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.expense-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.expense-card p:first-of-type {
+  font-weight: 500;
+  color: #111827;
+}
